@@ -23,7 +23,7 @@ MeqScanner is freeware network discovery &amp; auditing for Windows. It ARP-swee
 grabs service banners, and draws the whole thing on topology maps — all from a single executable
 that needs no setup and no admin.
 
-Think of it as *Fing for your desktop*: point it at a network, hit **Scan**, and see what's alive.
+Point it at a network, hit **Scan**, and see what's alive.
 
 ## Screenshots
 
