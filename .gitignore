@@ -1,0 +1,12 @@
+# Build output / binaries — the .exe ships as a GitHub release asset, not in the tree
+*.exe
+*.obj
+*.pdb
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+*.user
+*.suo
